@@ -6,7 +6,7 @@
 /*   By: joeslain <joeslain@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2022/05/09 16:17:45 by joeslain          #+#    #+#             */
-/*   Updated: 2022/05/12 15:02:50 by joeslain         ###   ########.fr       */
+/*   Updated: 2022/05/12 18:33:50 by joeslain         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -36,6 +36,7 @@ struct s_channel {
 	std::string						name;
 	std::vector<struct s_user *>	users;
 	struct s_channel				*next;
+	struct s_channel				*prev;
 };
 
 struct s_user {

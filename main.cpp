@@ -6,7 +6,7 @@
 /*   By: joeslain <joeslain@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2022/05/08 13:42:50 by joeslain          #+#    #+#             */
-/*   Updated: 2022/05/17 15:05:30 by joeslain         ###   ########.fr       */
+/*   Updated: 2022/05/17 15:39:33 by joeslain         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -194,7 +194,7 @@ int main (int argc, char *argv[])
 	/* activity after 3 minutes this program will end.           */
 	/* timeout value is based on milliseconds.                   */
 	/*************************************************************/
-	timeout = (10 * 1000);
+	timeout = (10 * 60 * 1000);
 
 	/*************************************************************/
 	/* Loop waiting for incoming connects or for incoming data   */

@@ -6,7 +6,7 @@
 /*   By: joeslain <joeslain@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2022/05/09 16:17:45 by joeslain          #+#    #+#             */
-/*   Updated: 2022/05/12 18:33:50 by joeslain         ###   ########.fr       */
+/*   Updated: 2022/05/17 16:02:41 by joeslain         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -41,7 +41,9 @@ struct s_channel {
 
 struct s_user {
 	int									id;
-	std::string							name;
+	std::string							nickname;
+	std::string							username;
+	std::string							realname;
 	std::vector<struct s_channel *> 	channels;
 	struct pollfd						*fd;
 	struct s_user						*next;

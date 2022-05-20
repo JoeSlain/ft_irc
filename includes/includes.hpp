@@ -6,7 +6,7 @@
 /*   By: joeslain <joeslain@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2022/05/09 16:17:45 by joeslain          #+#    #+#             */
-/*   Updated: 2022/05/20 11:50:19 by joeslain         ###   ########.fr       */
+/*   Updated: 2022/05/20 21:48:11 by joeslain         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -42,6 +42,7 @@ struct s_channel {
 
 struct s_user {
 	int									id;
+	short								operator;
 	std::string							nickname;
 	std::string							username;
 	std::string							realname;

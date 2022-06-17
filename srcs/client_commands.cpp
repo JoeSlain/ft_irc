@@ -6,7 +6,7 @@
 /*   By: joeslain <joeslain@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2022/05/17 15:35:51 by joeslain          #+#    #+#             */
-/*   Updated: 2022/06/07 16:26:04 by joeslain         ###   ########.fr       */
+/*   Updated: 2022/06/17 00:18:47 by joeslain         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -289,3 +289,4 @@ int ISON(std::vector<std::string > nicknames, user *user)
 	}
 	return send_message(ret, user, RPL_ISON);
 }
+

@@ -6,7 +6,7 @@
 /*   By: joeslain <joeslain@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2022/05/09 16:17:45 by joeslain          #+#    #+#             */
-/*   Updated: 2022/06/21 12:54:58 by joeslain         ###   ########.fr       */
+/*   Updated: 2022/06/23 19:26:03 by joeslain         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -159,4 +159,5 @@ void print_user(user *user);
 void print_channels();
 void print_str_vec(std::vector<std::string> v, std::string info);
 void printer(std::string s);
+void pp(std::string s);
 #endif

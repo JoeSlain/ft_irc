@@ -6,7 +6,7 @@
 /*   By: joeslain <joeslain@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2022/05/17 15:35:51 by joeslain          #+#    #+#             */
-/*   Updated: 2022/07/13 14:24:04 by joeslain         ###   ########.fr       */
+/*   Updated: 2022/08/22 17:08:03 by joeslain         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -25,5 +25,6 @@ int PASS(const std::string &server_password, const std::string &user_password, u
 	std::cout << "server pass : "<< server_password << " user pass :" << user_password << std::endl;
 	if (user_password.compare(server_password) != 0)
 		return send_message(create_msg(ERR_PASSWDMISMATCH, u, "", "", "", ""), u, ERR_PASSWDMISMATCH);
+	u->auth = 1;
 	return 0;
 }

@@ -6,7 +6,7 @@
 /*   By: joeslain <joeslain@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2022/05/08 13:42:50 by joeslain          #+#    #+#             */
-/*   Updated: 2022/08/22 17:04:39 by joeslain         ###   ########.fr       */
+/*   Updated: 2022/08/22 19:59:57 by joeslain         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -73,7 +73,10 @@ void delete_client(user *u)
 		for (std::vector<user *>::iterator ite = (*it)->users.begin(); ite != (*it)->users.end(); ite++)
 		{
 			if ((*ite) == u)
+			{
 				(*it)->users.erase(ite);
+				return ;
+			}
 		}
 	}
 	std::vector<channel *>().swap(u->channels);
